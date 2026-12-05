@@ -4,6 +4,8 @@ inputs: {
     ./core/default.nix
   ];
 
+  nixpkgs.config.allowUnfree = true;
+
   globals = {
     # Set <space> as the leader key
     # See `:help mapleader`

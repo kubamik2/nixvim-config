@@ -13,6 +13,7 @@ inputs: {
         { __unkeyed = "<leader>t"; group = "[T]oggle"; }
         { __unkeyed = "<leader>h"; group = "Git [H]unk"; mode = [ "n" "v" ]; }
         { __unkeyed = "gr"; group = "LSP Actions"; mode = "n"; }
+        { __unkeyed = "<leader>a"; group = "[A]i actions"; mode = "n"; }
       ];
     };
   };

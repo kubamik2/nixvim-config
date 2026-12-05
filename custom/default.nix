@@ -4,5 +4,6 @@ inputs: {
     ./toggleterm.nix
     ./lualine.nix
     ./oil.nix
+    ./sidekick.nix
   ];
 }
